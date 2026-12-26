@@ -137,6 +137,7 @@
       }
     });
 
+    grid.dataset.filter = filter;
     grid.classList.toggle("is-single", visible === 1);
     grid.classList.toggle("is-portrait-quad", portraits === 4);
     filterButtons.forEach((button) => {

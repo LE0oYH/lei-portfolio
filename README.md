@@ -1,4 +1,4 @@
-# 雷先生 · 短视频作品集
+# 雷先生部分作品集
 
 **在线地址（GitHub Pages）**：<https://le0oyh.github.io/lei-portfolio/>
 
