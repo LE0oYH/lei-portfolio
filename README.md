@@ -1,5 +1,7 @@
 # 雷先生 · 短视频作品集
 
+**在线地址（GitHub Pages）**：<https://le0oyh.github.io/lei-portfolio/>
+
 一份可直接在线播放的静态视频作品集。整体视觉沿用「森林 / 青柠 / 奶油」Bento 风格，与简历保持一致。
 
 - **作品数量**：17 部
